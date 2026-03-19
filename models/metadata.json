@@ -1,0 +1,144 @@
+{
+  "roc_auc": 0.8464,
+  "pr_auc": 0.6606,
+  "f1": 0.6416,
+  "precision": 0.5358,
+  "recall": 0.7995,
+  "threshold": 0.5,
+  "cv_roc_mean": 0.8461,
+  "cv_roc_std": 0.0086,
+  "cv_f1_mean": 0.6353,
+  "cv_f1_std": 0.0093,
+  "confusion_matrix": [
+    [
+      776,
+      259
+    ],
+    [
+      75,
+      299
+    ]
+  ],
+  "feature_importance": [
+    [
+      "Contract",
+      0.167281
+    ],
+    [
+      "tenure",
+      0.088545
+    ],
+    [
+      "risky_combo",
+      0.071755
+    ],
+    [
+      "unprotected_digital",
+      0.068705
+    ],
+    [
+      "charge_vs_median",
+      0.067306
+    ],
+    [
+      "MonthlyCharges",
+      0.065597
+    ],
+    [
+      "TotalCharges",
+      0.060025
+    ],
+    [
+      "charge_per_month",
+      0.059964
+    ],
+    [
+      "value_score",
+      0.056136
+    ],
+    [
+      "tenure_group",
+      0.055669
+    ],
+    [
+      "service_density",
+      0.041603
+    ],
+    [
+      "InternetService",
+      0.037443
+    ],
+    [
+      "price_shock",
+      0.033421
+    ],
+    [
+      "loyal_customer",
+      0.019602
+    ],
+    [
+      "PaymentMethod",
+      0.016748
+    ],
+    [
+      "PaperlessBilling",
+      0.011246
+    ],
+    [
+      "OnlineSecurity",
+      0.010993
+    ],
+    [
+      "num_services",
+      0.009599
+    ],
+    [
+      "gender",
+      0.008141
+    ],
+    [
+      "MultipleLines",
+      0.006844
+    ],
+    [
+      "TechSupport",
+      0.006642
+    ],
+    [
+      "StreamingMovies",
+      0.006609
+    ],
+    [
+      "Dependents",
+      0.005546
+    ],
+    [
+      "StreamingTV",
+      0.005313
+    ],
+    [
+      "Partner",
+      0.005151
+    ],
+    [
+      "OnlineBackup",
+      0.004558
+    ],
+    [
+      "SeniorCitizen",
+      0.003916
+    ],
+    [
+      "DeviceProtection",
+      0.003059
+    ],
+    [
+      "PhoneService",
+      0.002583
+    ]
+  ],
+  "n_train": 5634,
+  "n_test": 1409,
+  "train_churn_rate": 0.2654,
+  "elapsed_s": 33.1
+}
